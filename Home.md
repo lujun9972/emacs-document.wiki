@@ -1,1 +1,2 @@
-Welcome to the emacs-document wiki!
+本项目致力于翻译 Emacs 的相关文章，文档，为 Emacs 尽一份微博之力。
+欢迎诸位亲爱的道友或者准道友加入
