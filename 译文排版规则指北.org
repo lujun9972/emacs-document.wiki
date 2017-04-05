@@ -321,3 +321,5 @@
 ** 参考文献
 
    - [[https://github.com/mzlogin/chinese-copywriting-guidelines][chinese-copywriting-guidelines]]
+-----
+各位亲爱的道友，可能种种的条条框框会让你不适，但是这一切都是为了产生更好的文 档，为了传播我 Emacs 神教,希望大家体谅，Enjoy Emacs;Enjoy Hacking :)
