@@ -1,0 +1,24 @@
+
+** 领取提示
+   各位道友可以在 *raw* 目录领取相应的未翻译的文章，原则上是不会对领取文章的数量
+   做限制，能者多劳嘛，不过还是建议先翻译完一篇文章再领取新的文章。只需把你要翻
+   译的文章移动到 *processing* 目录即可，项目会使用 *generate_index.sh* 脚本自动
+   生成新的README
+   
+** 添加提示
+   如果某位道友发现某篇关于 Emacs 的好文章，那么你可以给该项目发一个 Pull
+   Request 添加到未翻译的 *raw* 目录
+   
+** 完成翻译提示
+   如果你已经完成某一篇文章的翻译，你需要更改以下信息：
+   #+BEGIN_SRC 
+    #+TITLE: 作为2016年的开发者,你需要学习Emacs(或者Vi) -> 文章对应的中文标题
+    #+URL: http://le-gall.bzh/developer-tips/2016/05/21/you-need-to-learn-emacs/
+    #+AUTHOR: lujun9972 -> 修改成您自己的用户名
+    #+CATEGORY: emacs-common -> 文章对应的分类
+    #+DATE: [2016-06-18 六 22:20] -> 文章完成翻译的时间
+    #+OPTIONS: ^:{}
+   #+END_SRC
+   -----
+   各位亲爱的道友，可能种种的条条框框会让你不适，但是这一切都是为了产生更好的文
+   档，为了传播我 *Emacs 神教*,希望大家体谅，Enjoy Emacs;Enjoy Hacking :)
