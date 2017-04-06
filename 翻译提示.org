@@ -10,7 +10,7 @@
    Request 添加到未翻译的 *raw* 目录
    
 ** 完成翻译提示
-   如果你已经完成某一篇文章的翻译，你需要更改以下信息：
+   如果你已经完成某一篇文章的翻译，你需要把文章从processing目录移动到具体的分类目录下,并修改以下信息：
    #+BEGIN_SRC 
     #+TITLE: 作为2016年的开发者,你需要学习Emacs(或者Vi) -> 文章对应的中文标题
     #+URL: http://le-gall.bzh/developer-tips/2016/05/21/you-need-to-learn-emacs/
